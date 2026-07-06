@@ -1,0 +1,23 @@
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+        <property name="connection.driver_class">com.mysql.jdbc.Driver</property>
+        <property name="connection.url">jdbc:mysql://localhost:3306/lpu</property>
+        <property name="connection.username">root</property>
+        <property name="connection.password">root</property>
+        <property name="hbm2ddl.auto">update</property>
+        <property name="show_sql">true</property>
+        <mapping class="com.lpu.MyDTO"></mapping>
+        <mapping class="com.lpu.relation.PrimeMinisterDTO"/>
+        <mapping class = "com.lpu.relation.CountryDTO"/>
+        <mapping class = "com.lpu.relation.StudentDTO"/>
+        <mapping class = "com.lpu.relation.SubjectDTO"/>
+        <mapping class = "com.lpu.relation.CompanyDTO"/>
+        <mapping class = "com.lpu.relation.EmployeeDTO"/>
+        <mapping class = "com.lpu.relation.DoctorDTO"/>
+        <mapping class = "com.lpu.relation.PatientDTO"/>
+
+    </session-factory>
+</hibernate-configuration>
